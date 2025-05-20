@@ -1,4 +1,4 @@
-[English](./README.md)
+[English](./)
 
 # 一次性密码客户端（OTP-Client）
 
