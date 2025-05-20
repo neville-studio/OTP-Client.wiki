@@ -30,7 +30,7 @@ This project was started on 2025-03-14.
 # When will release the first version?
 The first version has done on 2025-04-13, but I am getting the something important prosedures, this version cannot release yet. I will release after I have completed the prosedures.
 
-# System Requirement
+# Software Requirement
 As the first version, The System will requires Windows XP, at least Service Pack 3.
 
 Without any critical Bug, the first version is the last version which supports Windows XP, Service Pack 3.
@@ -47,7 +47,7 @@ P.S. This software is only for Windows yet.
 - Linux-based OS: No support plan.
 - MacOS: No support plan.
 
-# Support Plan && System Requirement
+# Support Plan &&  Operating System Requirement
 Microsoft has announced some of the OS has end of its life. It would be better for you to upgrade your OS to the latest version. (At OS End of life date column, the information from [Microsoft Product Lifecycle](https://learn.microsoft.com/lifecycle/products/).) But we will provide a support plan for the system requirement.
 
 | Operating System Version | Highest Software version |OS End of life Date | Support Until |
