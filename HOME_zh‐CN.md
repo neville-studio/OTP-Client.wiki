@@ -30,7 +30,7 @@ HOTP 算法基于 [RFC 4226](https://tools.ietf.org/html/rfc4226)，TOTP 算法�
 # 何时发布第一个版本？
 第一个版本已于 2025-04-13 完成，但由于正在办理一些重要手续，暂时无法发布。待手续完成后会发布。
 
-# 系统要求
+# 操作系统软件系统要求
 首个版本要求 Windows XP，至少 Service Pack 3。
 
 如无重大 Bug，首个版本将是最后一个支持 Windows XP SP3 的版本。
@@ -47,7 +47,7 @@ P.S. 本软件目前仅支持 Windows。
 - Linux 系统：暂无支持计划。
 - MacOS：暂无支持计划。
 
-# 支持计划与系统要求
+# 支持计划与操作系统要求
 微软已宣布部分操作系统停止支持。建议您升级至最新操作系统。（操作系统生命周期信息来自 [Microsoft Product Lifecycle](https://learn.microsoft.com/lifecycle/products/)。）我们将根据系统要求提供支持计划。
 
 |操作系统版本|最高支持软件版本|操作系统生命周期结束日期|支持截止日期|
