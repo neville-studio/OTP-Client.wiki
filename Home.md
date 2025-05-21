@@ -62,7 +62,7 @@ Microsoft has announced some of the OS has end of its life. It would be better f
 |Windows 10 LTSC 2019 |N/A|2029/1/9|At least 2029/1/9|
 |Windows 10 LTSC 2021 |N/A|2032/1/13|At least 2032/1/13|
 |Windows 11 |N/A|No|Not yet|
-|Windows 11 LTSC 2024|N/A|2034/10/10|At lease 2034/10/10|
+|Windows 11 LTSC 2024|N/A|2034/10/10|At least 2034/10/10|
 
 
 # Thanks
