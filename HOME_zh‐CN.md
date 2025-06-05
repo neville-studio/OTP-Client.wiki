@@ -50,7 +50,7 @@ P.S. 本软件目前仅支持 Windows。
 # 支持计划与操作系统要求
 微软已宣布部分操作系统停止支持。建议您升级至最新操作系统。（操作系统生命周期信息来自 [Microsoft Product Lifecycle](https://learn.microsoft.com/lifecycle/products/)。）我们将根据系统要求提供支持计划。
 
-|操作系统版本|最高支持软件版本|操作系统生命周期结束日期|支持截止日期|
+|操作系统版本|最后支持软件版本|操作系统生命周期结束日期|支持截止日期|
 |:-:|:-:|:-:|:-:|
 |Windows XP Service Pack 3|v0.0.0.1-XP|2014/4/8| 2025/5/28 |
 |Windows Vista Service Pack 2|N/A|2017/4/11|至少 2026/1/10|
@@ -67,7 +67,7 @@ P.S. 本软件目前仅支持 Windows。
 # 鸣谢
 
 ## 感谢以下仓库和项目
-- [nlohmann-json](https://github.com/nlohmann/json)，用于处理 JSON 的库，采用 MIT 许可证。[@nlohmann](https://github.com/nlohmann) 本项目使用 3.12.0 版本处理 JSON 数据。
+- [JSON for Modern C++](https://github.com/nlohmann/json)，用于处理 JSON 的库，采用 MIT 许可证。[@nlohmann](https://github.com/nlohmann) 本项目使用 3.12.0 版本处理 JSON 数据。
 
 ## 感谢 AI 生成器
 - **Github Copilot**，由 *Github* 提供代码建议，本项目使用 AI 代码建议生成代码。
