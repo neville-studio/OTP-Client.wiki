@@ -50,7 +50,7 @@ P.S. This software is only for Windows yet.
 # Support Plan &&  Operating System Requirement
 Microsoft has announced some of the OS has end of its life. It would be better for you to upgrade your OS to the latest version. (At OS End of life date column, the information from [Microsoft Product Lifecycle](https://learn.microsoft.com/lifecycle/products/).) But we will provide a support plan for the system requirement.
 
-| Operating System Version | Highest Software version |OS End of life Date | Support Until |
+| Operating System Version | Last Supported Version |OS End of life Date | Support Until |
 |:-:|:-:|:-:|:-:|
 |Windows XP Service Pack 3|v0.0.0.1-XP|2014/4/8| 2025/5/28 |
 |Windows Vista Service Pack 2|N/A|2017/4/11|At least 2026/1/10|
