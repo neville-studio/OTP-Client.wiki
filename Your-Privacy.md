@@ -30,6 +30,9 @@
 ### 四、法律声明  
 本政策符合《个人信息保护法》及《数据安全法》，用户数据主权100%归用户所有。  
 
+作者：Neville Studio
+联系方式：请在http://github.com/neville-studio/OTP-Client/issues留言
+
 ---
 
 ## English Version  
@@ -61,3 +64,6 @@
 
 ### 4. Legal Compliance  
 This policy adheres to GDPR/CCPA. Users retain **full ownership** of their data.  
+
+Author：Neville Studio
+Contact：Go to http://github.com/neville-studio/OTP-Client/issues
