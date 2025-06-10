@@ -33,12 +33,12 @@
 
 **联系开发者**：http://github.com/neville-studio/OTP-Client/issues
 
-此中文版隐私政策适用于中华人民共和国范围内使用软件。其他国家参与
+此中文版隐私政策适用于中华人民共和国范围内使用软件。其他国家隐私政策请参考下面的英文版本。
 
 
 ---
 
-## English Privacy Policy (GDPR/CCPA Compliant)
+## Privacy Policy
 
 **Effective Date:** 2025-06-10  
 **Current Version:** v1.0
