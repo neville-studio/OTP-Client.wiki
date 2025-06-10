@@ -1,72 +1,63 @@
-**生效日期：** 2025-06-10  
-**当前版本：** v1.0
+# 隐私政策
 
-### 一、数据收集与使用
+## 中文版  
+**适用地区：中华人民共和国大陆地区**  
+**最后更新：2025年6月10日**  
 
-1. **联网服务说明**  
-   本软件仅通过安全加密连接获取网络时钟信息（NTP协议），用于时间同步功能，**不涉及任何用户行为数据采集**。
+### 一、当前数据管理方式  
+1. **无备份服务**：  
+   当前版本**不提供任何数据备份服务**，所有数据仅通过操作系统加密存储于本地设备，卸载软件或重装系统将导致数据**永久丢失**。  
+2. **零数据上传**：  
+   开发者绝不主动上传用户数据至任何服务器。
 
-2. **用户数据处理**  
-   - 所有用户数据（如设置偏好、本地记录等）**完全存储于您的设备本地**  
-   - 采用操作系统提供的通用加密接口（如Android Keystore/iOS Keychain）进行加密存储  
-   - **开发者无法访问或获取任何本地存储数据**
+### 二、未来备份服务说明  
+1. **用户自主控制原则**：  
+   未来版本可能引入备份功能时，必须**由用户主动开启**，开发者不会擅自备份数据。  
+2. **服务器软件架构**：  
+   - 开发者仅提供**备份服务器端软件**，不提供存储接口  
+   - 用户可选择：  
+     - 将数据托管至**自建内网服务器**  
+     - 使用**第三方服务商**的存储服务  
+3. **第三方责任**：  
+   若选择第三方服务商，其数据管理须遵守该服务商的隐私政策，与本软件无关。
 
-3. **数据恢复声明**  
-   - 用户数据与设备操作系统绑定  
-   - **当前版本(v1.0)不提供数据备份与恢复服务**  
-   - 重装系统将导致加密数据永久删除  
-   - *注：未来版本可能增加可选备份功能，届时将单独征得用户同意*
+### 三、数据安全承诺  
+1. **本地加密**：  
+   所有数据始终通过操作系统级加密存储，包括未来本地备份文件。  
+2. **服务器软件合规**：  
+   备份服务器端软件将附带独立隐私政策，明确数据管辖范围。
 
-### 二、数据共享与披露
-- **绝不共享**：开发者不会以任何形式收集、传输、出售或共享用户数据  
-- **无第三方服务**：软件不集成任何数据分析或广告SDK  
-
-### 三、服务变更说明
-- 未来新增备份功能时：  
-  ✓ 通过版本更新说明明确告知  
-  ✓ 保持现有数据本地存储的默认选项  
-  ✓ 需用户主动启用并授权备份服务  
-
-### 四、法律责任与免责
-- 符合《中华人民共和国个人信息保护法》第13条（无需同意的合法处理情形）  
-- 因用户设备损坏、系统重装等导致的数据丢失，开发者不承担责任  
-
-**联系开发者**：http://github.com/neville-studio/OTP-Client/issues
-
-此中文版隐私政策适用于中华人民共和国范围内使用软件。其他国家隐私政策请参考下面的英文版本。
-
+### 四、法律声明  
+本政策符合《个人信息保护法》及《数据安全法》，用户数据主权100%归用户所有。  
 
 ---
 
-## Privacy Policy
+## English Version  
+**Applicable Regions: All countries outside Mainland China**  
+**Last Updated: June 10, 2025**  
 
-**Effective Date:** 2025-06-10  
-**Current Version:** v1.0
+### 1. Current Data Practices  
+1. **No Backup Service**:  
+   Current version **does NOT provide backup**. All data is **OS-encrypted and local-only**. Reinstalling OS or uninstalling the app will **permanently erase data**.  
+2. **Zero Data Collection**:  
+   We **never** upload user data to servers.
 
-### 1. Data Collection & Use
-- **Network Services**  
-  The software solely connects to NTP servers for time synchronization via encrypted channels. **Zero user activity data is collected.**
+### 2. Future Backup Services  
+1. **User-Controlled Opt-In**:  
+   Any future backup features require **explicit user activation**. No automatic backups.  
+2. **Server Software Model**:  
+   - We will only provide **backup server software**, not storage interfaces  
+   - User options include:  
+     - Deploying to **private intranet servers**  
+     - Using **third-party storage providers**  
+3. **Third-Party Liability**:  
+   If using third-party providers, their privacy policies govern the data - not ours.
 
-### 2. Data Storage & Security
-- All user-generated data is **stored exclusively on your device**  
-- Encrypted using OS-provided cryptographic APIs (Android Keystore/iOS Keychain)  
-- **Developer has no access to locally stored data**
+### 3. Security Commitments  
+1. **End-to-End Encryption**:  
+   All data (including local backups) remains **OS-encrypted**.  
+2. **Server Software Compliance**:  
+   Backup server software will have its own privacy policy clarifying data jurisdiction.
 
-### 3. Data Services Notice
-- **Current version (v1.0) does NOT provide backup/recovery services**  
-- OS reinstallation will permanently destroy encrypted data  
-- *Future versions may introduce optional backup features with explicit user consent*
-
-### 4. Service Evolution
-- For future backup functionality:  
-  ✓ Clear notification in release notes  
-  ✓ Local storage remains default option  
-  ✓ Requires explicit user opt-in  
-
-### 5. Legal Compliance
-- Processes only device-local data under GDPR Article 6(1)(b)  
-- CCPA-exempt as no personal information leaves user's device  
-
-**Contact:** http://github.com/neville-studio/OTP-Client/issues  
-
-This English Edition is capable for Other country except PRC, for PRC plz refer Chinese version.
+### 4. Legal Compliance  
+This policy adheres to GDPR/CCPA. Users retain **full ownership** of their data.  
