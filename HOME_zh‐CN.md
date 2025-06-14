@@ -38,7 +38,8 @@ Windows 软件要求：
 |-|-|-|-|-|
 |Windows XP Service Pack 3|Microsoft Visual C++ Redistributable 2015-2019|16.7|2020-08-05|[点此下载](https://my.visualstudio.com/Downloads?q=Visual%20C++%20Redistributable%20for%20Visual%20Studio%202019%20(version%2016.7))|
 |Windows Vista Service Pack 2|Microsoft Visual C++ Redistributable 2015-2019|16.11|2021-08-10|[点此下载](https://my.visualstudio.com/Downloads?q=Visual%20C++%20Redistributable%20for%20Visual%20Studio%202019%20(version%2016.11))|
-|Windows 7 Service Pack 1 及以上|Microsoft Visual C++ Redistributable 2015-2022|最新版|N/A|[x86](https://aka.ms/vs/17/release/vc_redist.x86.exe) [x64](https://aka.ms/vs/17/release/vc_redist.x64.exe) [arm64](https://aka.ms/vs/17/release/vc_redist.arm64.exe)|
+|Windows 7 Service Pack 1 及以上（旧版UI）|Microsoft Visual C++ Redistributable 2015-2022|Latest| N/A|[x86](https://aka.ms/vs/17/release/vc_redist.x86.exe) [x64](https://aka.ms/vs/17/release/vc_redist.x64.exe) [arm64](https://aka.ms/vs/17/release/vc_redist.arm64.exe)|
+|Windows 10, version 1809 及以上 (使用新的WinUI3 UI)|Microsoft Visual C++ Redistributable 2015-2022<br>Windows App SDK Runtime|Latest<br>1.7.3| N/A|[x86](https://aka.ms/windowsappsdk/1.7/1.7.250606001/windowsappruntimeinstall-x86.exe) [x64](https://aka.ms/windowsappsdk/1.7/1.7.250606001/windowsappruntimeinstall-x64.exe) [arm64](https://aka.ms/windowsappsdk/1.7/1.7.250606001/windowsappruntimeinstall-arm64.exe)|
 
 P.S. 本软件目前仅支持 Windows。
 - Linux 系统：暂无支持计划。
